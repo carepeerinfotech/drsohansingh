@@ -1,0 +1,4 @@
+[submodule "packages/cms"]
+	path = packages/cms
+	url = git@gh-cms:carepeerinfotech/cms.git
+	branch = main
