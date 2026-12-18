@@ -1,0 +1,47 @@
+<main id="main" data-section="/appointment">
+<!-- Page title -->
+<section class="page-title">
+  <div class="wrap">
+    <h1>Book an Appointment</h1>
+    <ol class="crumbs" aria-label="You are here"><li><a href="/">Home</a></li><li aria-current="page">Book Appointment</li></ol>
+  </div>
+</section>
+
+<!-- Form -->
+<section class="band tint">
+  <div class="wrap">
+    <div class="head mid"><h2>Request an Appointment</h2><p>Fill in the form, or simply call us. Our team will confirm a day and time with you.</p></div>
+    <div class="appt">
+      <form class="form" id="appointment-form" novalidate>
+        <h2>Your Details</h2>
+        <p>Fields marked * are needed. Sending the form opens your email app with these details filled in, ready to send.</p>
+        <div class="fields">
+          <div class="field"><label for="f-name">Full name *</label><input id="f-name" name="name" required autocomplete="name"></div>
+          <div class="field"><label for="f-phone">Phone number *</label><input id="f-phone" name="phone" type="tel" required autocomplete="tel" pattern="[0-9+ \-]{8,}"></div>
+          <div class="field full"><label for="f-email">Email <small>(optional)</small></label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+          <div class="field"><label for="f-service">Speciality *</label><select id="f-service" name="service" required><option value="">Choose one</option><option>Not sure / general eye check-up</option><option>Retina</option><option>Cataract</option><option>Uveitis</option><option>Glaucoma</option><option>Cornea</option><option>Squint</option><option>Neuro-Ophthalmology</option><option>Cataract &amp; Intraocular Lenses</option><option>Paediatric Ophthalmology &amp; Squint</option><option>Laser &amp; Imaging</option></select></div>
+          <div class="field"><label for="f-doctor">Doctor</label><select id="f-doctor" name="doctor"><option>No preference</option><option>Dr. Preetam Singh</option><option>Dr. Veer Singh</option><option>Dr. Arjan Singh</option></select></div>
+          <div class="field full"><label for="f-date">Preferred date <small>(optional)</small></label><input id="f-date" name="date" type="date"></div>
+          <div class="field full"><label for="f-message">What have you noticed? <small>(optional)</small></label><textarea id="f-message" name="message" placeholder="For example: blurred vision in the left eye for two weeks"></textarea></div>
+        </div>
+        <button class="btn big" type="submit"><svg class="icon" aria-hidden="true"><use href="#i-send"/></svg>Send Appointment Request</button>
+        <p class="note sent" hidden>Your email app should now be open with your request. Press send there. If nothing opened, please call <a href="tel:+917814501189">+91 78145 01189</a>.</p>
+      </form>
+      <aside class="appt-side">
+        <div class="info-card">
+          <h2>Prefer to Call?</h2>
+          <ul>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span><a href="tel:+917814501189">+91 78145 01189</a></span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span><a href="tel:+919356154141">+91 93561 54141</a></span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span><a href="tel:+919855500292">+91 98555 00292</a></span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span><a href="mailto:info@drsohansingheyehospital.com">info@drsohansingheyehospital.com</a></span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>7-Shivala Bhaiyan, Batala Road, Amritsar</span></li>
+          </ul>
+          <a class="btn" href="tel:+917814501189"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call Now</a>
+        </div>
+        <p class="pill warn"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span><b>Urgent?</b> Sudden floaters, flashes of light or loss of vision need immediate attention. Please call instead of sending the form.</span></p>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>

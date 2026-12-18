@@ -3,16 +3,15 @@
 namespace Database\Seeders;
 
 use Illuminate\Database\Seeder;
-use Peer\CMS\Database\Seeders\PageSeeder;
 
 class DatabaseSeeder extends Seeder
 {
     /**
-     * The first admin (from ADMIN_EMAIL and ADMIN_PASSWORD), and a published home
-     * page at `/`, on the CMS's starter layout.
+     * The first admin (from ADMIN_EMAIL and ADMIN_PASSWORD), and the hospital's
+     * website: its layout, pages and media, with the home page at `/`.
      */
     public function run(): void
     {
-        $this->call([AdminUserSeeder::class, PageSeeder::class]);
+        $this->call([AdminUserSeeder::class, WebsiteSeeder::class]);
     }
 }

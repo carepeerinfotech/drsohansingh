@@ -1,0 +1,163 @@
+{
+    "about-hospital": {
+        "name": "About the Hospital",
+        "title": "About the Hospital | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"Dr. Sohan Singh Eye Hospital, Amritsar: 100 years and four generations of eye care, and a pioneer of retina surgery in North India since 1979.\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/about-hospital\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"About the Hospital | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"Dr. Sohan Singh Eye Hospital, Amritsar: 100 years and four generations of eye care, and a pioneer of retina surgery in North India since 1979.\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/about-hospital\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "alumni": {
+        "name": "Alumni (Ex-Fellows)",
+        "title": "Alumni (Ex-Fellows) | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"Doctors from India, Uzbekistan, Ghana, Pakistan and Dubai who trained as vitreo-retina fellows at Dr. Sohan Singh Eye Hospital, Amritsar.\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/alumni\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Alumni (Ex-Fellows) | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"Doctors from India, Uzbekistan, Ghana, Pakistan and Dubai who trained as vitreo-retina fellows at Dr. Sohan Singh Eye Hospital, Amritsar.\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/alumni\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "appointment": {
+        "name": "Book an Appointment",
+        "title": "Book an Appointment | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"Request an appointment at Dr. Sohan Singh Eye Hospital, Amritsar, or call +91 78145 01189.\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/appointment\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Book an Appointment | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"Request an appointment at Dr. Sohan Singh Eye Hospital, Amritsar, or call +91 78145 01189.\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/appointment\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "cataract": {
+        "name": "Cataract Surgery",
+        "title": "Cataract Surgery | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"Stitchless micro surgery with a lens implant, performed routinely for both children and adults.\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/cataract\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Cataract Surgery | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"Stitchless micro surgery with a lens implant, performed routinely for both children and adults.\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/cataract\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "cataract-intraocular-lenses": {
+        "name": "Cataract & Intraocular Lenses",
+        "title": "Cataract & Intraocular Lenses | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"The lens implant chosen for your eye during cataract surgery, and how to pick the right one.\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/cataract-intraocular-lenses\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Cataract &amp; Intraocular Lenses | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"The lens implant chosen for your eye during cataract surgery, and how to pick the right one.\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/cataract-intraocular-lenses\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "contact-us": {
+        "name": "Contact Us",
+        "title": "Contact Us | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"Address, phone numbers, email and map for Dr. Sohan Singh Eye Hospital, 7-Shivala Bhaiyan, Batala Road, Amritsar, Punjab 143001.\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/contact-us\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Contact Us | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"Address, phone numbers, email and map for Dr. Sohan Singh Eye Hospital, 7-Shivala Bhaiyan, Batala Road, Amritsar, Punjab 143001.\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/contact-us\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "cornea": {
+        "name": "Cornea Care and Transplants",
+        "title": "Cornea Care and Transplants | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"Prompt treatment for corneal infections, with corneal transplants performed routinely.\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/cornea\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Cornea Care and Transplants | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"Prompt treatment for corneal infections, with corneal transplants performed routinely.\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/cornea\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "doctors": {
+        "name": "Our Doctors",
+        "title": "Our Doctors | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"Meet the eye specialists of Dr. Sohan Singh Eye Hospital, Amritsar: retina and cataract surgeons trained at Sankara Nethralaya, Chennai.\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/doctors\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Our Doctors | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"Meet the eye specialists of Dr. Sohan Singh Eye Hospital, Amritsar: retina and cataract surgeons trained at Sankara Nethralaya, Chennai.\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/doctors\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "dr-arjan-singh": {
+        "name": "Dr. Arjan Singh",
+        "title": "Dr. Arjan Singh | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"Dr. Arjan Singh, Director, Eye Specialist, Retina and Cataract Surgeon at Dr. Sohan Singh Eye Hospital, Amritsar. MBBS, MS (Eye), FVRS, FMRF (Sankara Nethralaya).\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/dr-arjan-singh\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Dr. Arjan Singh | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"Dr. Arjan Singh, Director, Eye Specialist, Retina and Cataract Surgeon at Dr. Sohan Singh Eye Hospital, Amritsar. MBBS, MS (Eye), FVRS, FMRF (Sankara Nethralaya).\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/dr-arjan-singh\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "dr-preetam-singh": {
+        "name": "Dr. Preetam Singh",
+        "title": "Dr. Preetam Singh | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"Dr. Preetam Singh, Director, Eye Specialist and Retina Surgeon at Dr. Sohan Singh Eye Hospital, Amritsar. MBBS, DOMS (Eye), FVRS, FMRF (Sankara Nethralaya).\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/dr-preetam-singh\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Dr. Preetam Singh | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"Dr. Preetam Singh, Director, Eye Specialist and Retina Surgeon at Dr. Sohan Singh Eye Hospital, Amritsar. MBBS, DOMS (Eye), FVRS, FMRF (Sankara Nethralaya).\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/dr-preetam-singh\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "dr-reena-makhni": {
+        "name": "Dr. Reena Makhni",
+        "title": "Dr. Reena Makhni | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"Dr. Reena Makhni, Director, Chief Anaesthesiologist and Hospital Administrator at Dr. Sohan Singh Eye Hospital, Amritsar. MBBS, MD (Anaesthesia).\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/dr-reena-makhni\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Dr. Reena Makhni | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"Dr. Reena Makhni, Director, Chief Anaesthesiologist and Hospital Administrator at Dr. Sohan Singh Eye Hospital, Amritsar. MBBS, MD (Anaesthesia).\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/dr-reena-makhni\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "dr-veer-singh": {
+        "name": "Dr. Veer Singh",
+        "title": "Dr. Veer Singh | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"Dr. Veer Singh, Director, Eye Specialist, Retina and Cataract Surgeon at Dr. Sohan Singh Eye Hospital, Amritsar. MBBS, MS (Eye), FVRS, FMRF (Sankara Nethralaya), FICO (Retina, U.K.), FASRS (U.S.A.).\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/dr-veer-singh\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Dr. Veer Singh | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"Dr. Veer Singh, Director, Eye Specialist, Retina and Cataract Surgeon at Dr. Sohan Singh Eye Hospital, Amritsar. MBBS, MS (Eye), FVRS, FMRF (Sankara Nethralaya), FICO (Retina, U.K.), FASRS (U.S.A.).\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/dr-veer-singh\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "facilities": {
+        "name": "Hospital Facilities",
+        "title": "Hospital Facilities | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"Operation theatre, retinal imaging, green laser, diagnostic room and an on-site ophthalmic microbiology laboratory at Dr. Sohan Singh Eye Hospital, Amritsar.\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/facilities\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Hospital Facilities | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"Operation theatre, retinal imaging, green laser, diagnostic room and an on-site ophthalmic microbiology laboratory at Dr. Sohan Singh Eye Hospital, Amritsar.\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/facilities\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "glaucoma": {
+        "name": "Glaucoma",
+        "title": "Glaucoma | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"Raised pressure inside the eye can damage sight for good. Treatment can stop or slow further loss.\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/glaucoma\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Glaucoma | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"Raised pressure inside the eye can damage sight for good. Treatment can stop or slow further loss.\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/glaucoma\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "home": {
+        "name": "Home",
+        "title": "Dr. Sohan Singh Eye Hospital, Amritsar | Retina, Cataract & Eye Care",
+        "is_home": true,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"Dr. Sohan Singh Eye Hospital, Amritsar: four generations of eye specialists offering retina surgery, stitchless cataract surgery and complete eye care.\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Dr. Sohan Singh Eye Hospital, Amritsar\">\n<meta property=\"og:description\" content=\"Four generations of eye specialists offering retina surgery, stitchless cataract surgery and complete eye care.\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<script type=\"application/ld+json\">\n{\"@context\":\"https://schema.org\",\"@type\":[\"Hospital\",\"MedicalClinic\"],\"name\":\"Dr. Sohan Singh Eye Hospital\",\"url\":\"https://www.drsohansingheyehospital.com/\",\"image\":\"https://www.drsohansingheyehospital.com/media/images/share.jpg\",\"telephone\":[\"+91-78145-01189\",\"+91-93561-54141\",\"+91-98555-00292\"],\"email\":\"info@drsohansingheyehospital.com\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"7-Shivala Bhaiyan, Batala Road\",\"addressLocality\":\"Amritsar\",\"addressRegion\":\"Punjab\",\"postalCode\":\"143001\",\"addressCountry\":\"IN\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":31.638744,\"longitude\":74.886661},\"sameAs\":[\"https://www.facebook.com/S.B.Dr.SohanSinghEyeHosp\",\"https://www.instagram.com/dr.sohansingheyehospital/\"]}\n</script>"
+    },
+    "laser-imaging": {
+        "name": "Laser & Retinal Imaging",
+        "title": "Laser & Retinal Imaging | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"A detailed view of the retina, with laser treatment when it is needed.\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/laser-imaging\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Laser &amp; Retinal Imaging | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"A detailed view of the retina, with laser treatment when it is needed.\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/laser-imaging\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "neuro-ophthalmology": {
+        "name": "Neuro-Ophthalmology",
+        "title": "Neuro-Ophthalmology | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"Vision problems that begin in the optic nerve, the link between the eye and the brain.\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/neuro-ophthalmology\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Neuro-Ophthalmology | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"Vision problems that begin in the optic nerve, the link between the eye and the brain.\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/neuro-ophthalmology\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "our-ancestors": {
+        "name": "Our Ancestors",
+        "title": "Our Ancestors | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"The lives of Dr. Sohan Singh (1882 – 1961) and Dr. Ranbir Singh (1916 – 2014), the first two generations of eye surgeons behind Dr. Sohan Singh Eye Hospital, Amritsar.\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/our-ancestors\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Our Ancestors | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"The lives of Dr. Sohan Singh (1882 – 1961) and Dr. Ranbir Singh (1916 – 2014), the first two generations of eye surgeons behind Dr. Sohan Singh Eye Hospital, Amritsar.\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/our-ancestors\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "paediatric-ophthalmology-squint": {
+        "name": "Paediatric Ophthalmology & Squint",
+        "title": "Paediatric Ophthalmology & Squint | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"Eye care for children, including squint that can affect how vision develops.\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/paediatric-ophthalmology-squint\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Paediatric Ophthalmology &amp; Squint | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"Eye care for children, including squint that can affect how vision develops.\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/paediatric-ophthalmology-squint\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "retina": {
+        "name": "Retina Care and Surgery",
+        "title": "Retina Care and Surgery | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"Surgery and medical care for the light-sensitive layer at the back of the eye. Retina surgery has been performed at this hospital since March 1979.\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/retina\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Retina Care and Surgery | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"Surgery and medical care for the light-sensitive layer at the back of the eye. Retina surgery has been performed at this hospital since March 1979.\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/retina\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "specialities": {
+        "name": "Specialities and Treatments",
+        "title": "Specialities and Treatments | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"Retina, cataract, uveitis, glaucoma, cornea, squint, neuro-ophthalmology and children’s eye care at Dr. Sohan Singh Eye Hospital, Amritsar.\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/specialities\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Specialities and Treatments | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"Retina, cataract, uveitis, glaucoma, cornea, squint, neuro-ophthalmology and children’s eye care at Dr. Sohan Singh Eye Hospital, Amritsar.\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/specialities\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "squint": {
+        "name": "Squint (Strabismus)",
+        "title": "Squint (Strabismus) | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"When the two eyes do not line up. A squint can be checked at any age.\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/squint\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Squint (Strabismus) | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"When the two eyes do not line up. A squint can be checked at any age.\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/squint\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    },
+    "uveitis": {
+        "name": "Uveitis",
+        "title": "Uveitis | Dr. Sohan Singh Eye Hospital, Amritsar",
+        "is_home": false,
+        "status": "published",
+        "seo_head": "<meta name=\"description\" content=\"Inflammation inside the eye that needs early diagnosis and treatment to protect your sight.\">\n<link rel=\"canonical\" href=\"https://www.drsohansingheyehospital.com/uveitis\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"Uveitis | Dr. Sohan Singh Eye Hospital\">\n<meta property=\"og:description\" content=\"Inflammation inside the eye that needs early diagnosis and treatment to protect your sight.\">\n<meta property=\"og:url\" content=\"https://www.drsohansingheyehospital.com/uveitis\">\n<meta property=\"og:image\" content=\"https://www.drsohansingheyehospital.com/media/images/share.jpg\">"
+    }
+}
